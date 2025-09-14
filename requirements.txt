@@ -1,0 +1,10 @@
+openai-agents
+openai
+python-pptx
+pydantic
+python-dotenv
+PyYAML
+python-docx
+pypdf
+PyMuPDF
+gradio
